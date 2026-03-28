@@ -25,7 +25,7 @@ pip install -r requirements.txt
 
 ## Configuration
 
-Get your API token from [https://app.hackthebox.com/profile/settings](https://app.hackthebox.com/profile/settings) under **App Tokens**.
+Get your API token from [https://app.hackthebox.com/account-settings](https://app.hackthebox.com/account-settings) under **App Tokens**.
 
 On first launch, you will be prompted to enter it. The key is stored in `~/.config/htb-cli/config.json` with permissions set to `600`.
 

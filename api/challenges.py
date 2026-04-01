@@ -36,7 +36,7 @@ def stop_instance(challenge_id: int) -> dict:
 def submit_flag(challenge_id: int, flag: str, difficulty: int) -> dict:
     """difficulty: 1-10 → converti en 10-100"""
     return post("challenge/own", {
-        "id": challenge_id,
+        "challenge_id": challenge_id,
         "flag": flag,
         "difficulty": str(difficulty * 10),
     })

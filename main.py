@@ -133,7 +133,7 @@ def _show_challenge(c: dict, cats: dict, c_api) -> None:
             diff = ask_difficulty()
             res = c_api.submit_flag(c["id"], flag, diff)
             msg = res.get("message", "")
-            if res.get("success", 0):
+            if res.get("success", 0) or "Congratulations" in msg:
                 console.print(f"[bold green]Correct flag![/] {msg}")
             else:
                 console.print(f"[red]Wrong flag.[/] {msg}")
@@ -289,7 +289,7 @@ def handle_machines() -> None:
                         diff = ask_difficulty()
                         res = m_api.submit_flag(machine["id"], flag, diff)
                         msg = res.get("message", "")
-                        if res.get("success", 0):
+                        if res.get("success", 0) or "Congratulations" in msg:
                             console.print(f"[bold green]Correct flag![/] {msg}")
                         else:
                             console.print(f"[red]Wrong flag.[/] {msg}")
